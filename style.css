@@ -1,0 +1,128 @@
+/* Dark/Light Themes */
+body.dark {
+  background: #1e1e1e;
+  color: #f1f1f1;
+}
+body.light {
+  background: #f1f1f1;
+  color: #1e1e1e;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+#game {
+  width: 400px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+body.dark #game {
+  background: #2b2b2b;
+}
+body.light #game {
+  background: #ffffff;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+#meter {
+  background: #ccc;
+  height: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+#fill {
+  height: 100%;
+  width: 0%;
+  background: #ff5555;
+  transition: width 0.2s;
+}
+
+.email {
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+}
+body.dark .email {
+  background: #3a3a3a;
+}
+body.light .email {
+  background: #eaeaea;
+}
+
+.email h3 {
+  margin: 0;
+  font-size: 14px;
+  color: #ffd700;
+}
+
+.email p {
+  margin: 5px 0;
+  font-size: 13px;
+}
+
+button {
+  background: #24384b;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  margin-right: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background: #d8d7d7;
+}
+body.light button {
+  background: #69c7d8;
+  color: #000;
+}
+body.light button:hover {
+  background: #bbb;
+}
+
+#livesDisplay {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+#exitButton {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: inherit;
+}
+#exitButton:hover {
+  color: #ff5555;
+}
+
+.hidden {
+  display: none;
+  text-align: center;
+}
+
+.screen {
+  text-align: center;
+}
+
+.screen.hidden {
+  display: none;
+}
+
+ul {
+  text-align: left;
+  padding: 0 30px;
+}

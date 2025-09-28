@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Inbox Overload</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+  <div id="menuScreen" class="screen">
+    <h1>📧 Inbox Overload</h1>
+    <p>Select Difficulty:</p>
+    <button onclick="startGame('rookie')">Rookie</button>
+    <button onclick="startGame('intermediate')">Intermediate</button>
+    <button onclick="startGame('impossible')">Impossible</button>
+    <br><br>
+    <button onclick="showHowToPlay()">How to Play</button>
+    <button onclick="toggleTheme()">Toggle Dark/Light</button>
+  </div>
+
+  <div id="howToPlayScreen" class="screen hidden">
+    <h1>How to Play</h1>
+    <p>Spam and friend emails will flood your inbox.</p>
+    <ul>
+      <li><b>Delete</b> spam to free space.</li>
+      <li><b>Reply</b> to friends to help them.</li>
+      <li>Deleting friends or replying to spam = lose 1 life.</li>
+      <li>Rookie = 5 ❤️, Intermediate = 3 ❤️, Impossible = 1 ❤️.</li>
+      <li>If your inbox fills up, you lose.</li>
+      <li>Difficulty sets how fast emails come and inbox size.</li>
+      <li>You have 30 seconds to score as many points as possible.</li>
+    </ul>
+    <button onclick="showMenu()">Back</button>
+  </div>
+
+  <div id="gameScreen" class="screen hidden">
+    <!-- Exit Arrow -->
+    <button id="exitButton" onclick="showMenu()">⬅</button>
+
+    <h1>📧 Inbox Overload</h1>
+    <p id="difficultyDisplay">Mode: Rookie</p>
+    <p id="livesDisplay">Lives: ❤️❤️❤️</p>
+    <p id="timerDisplay">Time: 30s</p>
+    <p id="scoreDisplay">Score: 0</p>
+    <div id="meter"><div id="fill"></div></div>
+    <div id="emails"></div>
+    <div id="endScreen" class="hidden">
+      <h2 id="endMessage"></h2>
+      <button onclick="restartGame()">Restart</button>
+      <button onclick="showMenu()">Menu</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
